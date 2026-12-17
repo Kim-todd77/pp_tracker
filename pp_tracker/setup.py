@@ -15,7 +15,7 @@ setup(
     zip_safe=True,
     maintainer='ifeln',
     maintainer_email='ifeln@todo.todo',
-    description='TODO: Package description',
+    description='ROS 2 path tracking with Pure Pursuit and Stanley controllers.',
     license='TODO: License declaration',
     extras_require={
         'test': [
@@ -24,7 +24,6 @@ setup(
     },
     entry_points={
         'console_scripts': [
-            'odom_printer = pp_tracker.odom_printer:main',
             'path_publisher = pp_tracker.path_publisher:main',
             'pure_pursuit = pp_tracker.pure_pursuit:main',
             'stanley = pp_tracker.stanley:main'
